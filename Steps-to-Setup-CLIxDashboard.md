@@ -14,10 +14,10 @@ In this part of wiki, we will give detailed steps involved in setting up CLIxDas
 6. Get uid of user in host machine where the above mentioned folders are present. Then update 'DOCKER_UID' in with this uid in docker-compose.yml file of CLIxDashboard
 
 ##### Setup clix_dashboard_backend 
-7. Follow the steps described [here](https://github.com/Pardhu448/clix_dashboard_backend/wiki/Setup-clix_dashboard_backend) to setup CLIx_dashboard backend
+7. Follow the steps described [here](https://github.com/Pardhu448/clix_dashboard_backend/wiki/Setup-clix_dashboard_backend) to setup CLIxDashboard backend
  
 ##### orchestrate constituent containers
-8. run 'docker-compose up -d' command in the CLIx_dashboard directory
+8. run 'docker-compose up -d' command in the CLIxDashboard directory
 
 ##### Initialize Batchprocessing data pipeline using Airflow
 9. Follow steps outlined [here](https://github.com/Pardhu448/clix_dashboard_backend_AF/wiki/Setup-for-Airflow-Docker)
@@ -25,4 +25,4 @@ In this part of wiki, we will give detailed steps involved in setting up CLIxDas
 ##### Create Login for schools
 10. After one iteration of processing is done through Airflow, we will have data tables of all schools on backend DB. Follow [these](https://github.com/Pardhu448/clix_dashboard_backend/wiki/Login-for-Newly-Synced-Schools) steps to create login credentials for these schools
 
-9. Open CLIx_dashboard website at port 3000  
+9. Open CLIxDashboard website at port 3000  
