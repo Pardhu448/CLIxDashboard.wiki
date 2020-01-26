@@ -1,4 +1,4 @@
-In this part of the wiki, we will give detailed steps involved in setting up CLIx_dashboard on a server or on a local machine. 
+In this part of wiki, we will give detailed steps involved in setting up CLIxDashboard on a server or on a local machine. 
 
 ##### Get Source Code
 0. create a folder for CLIxDashboard - 'mkdir CLIxDashboard' and move into it
@@ -18,5 +18,11 @@ In this part of the wiki, we will give detailed steps involved in setting up CLI
  
 ##### orchestrate constituent containers
 8. run 'docker-compose up -d' command in the CLIx_dashboard directory
+
+##### Initialize Batchprocessing data pipeline using Airflow
+9. Follow steps outlined [here](https://github.com/Pardhu448/clix_dashboard_backend_AF/wiki/Setup-for-Airflow-Docker)
+
+##### Create Login for schools
+10. After one iteration of processing is done through Airflow, we will have data tables of all schools on backend DB. Follow [these](https://github.com/Pardhu448/clix_dashboard_backend/wiki/Login-for-Newly-Synced-Schools) steps to create login credentials for these schools
 
 9. Open CLIx_dashboard website at port 3000  
